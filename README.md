@@ -16,6 +16,9 @@ PCB:
 PCB 3d Model:
 ![PCB 3d Model](https://github.com/araschke001-commits/Weather-Display/blob/main/Images/PCB%203d%20Model.png)
 
+### Note on the PCB
+Please open the .epro2 files through EasyEDA Pro rather than the Weather Display Schematic Source.json file. That one apparently is corrupted and doesn't work properly. The Weather Display PCB.epro2 file is of the full project, with PCB and schematic, while the Weather Display Schematic.epro2 file is only of the schematic.
+
 ## 3d Model
 I imported the PCB into Onshape and made a [plastic stabilizer](https://github.com/araschke001-commits/Weather-Display/blob/main/OLED%20Stabilizer.step) to hold up the OLED there. ([Onshape link](https://cad.onshape.com/documents/d8afbd5a1b3dcb9baa82b799/w/5803ecc0fab9b01c42c92a63/e/ad6594a9bd6fcb596a3274d7?renderMode=0&uiState=6aec12e4aeed48659a011583))
 
